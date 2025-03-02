@@ -39,7 +39,7 @@ Here is an example script that uses the `connect-db.php` file to establish a dat
 
 ```php
 <?php
-include_once 'path/to/api/includes/connect-db.php';
+include_once 'path/to/public/includes/connect-db.php';
 
 try {
     $stmt = $pdo->query("SELECT * FROM your_table_name");
