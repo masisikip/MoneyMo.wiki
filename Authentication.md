@@ -26,7 +26,7 @@ The `authenticate` function in `auth.php` is used to verify the user's authentic
    ```
 
 ##### Parameters:
-- `$privilege` (int): The required user privilege level.
+- `$privilege` (int): The required user privilege level (0 for user level, 1 for admin level).
 - `$strict` (bool): If set to `true`, the user must exactly match the privilege. If set to `false`, user can access lower or equal privelege
 
 ##### Returns:
